@@ -105,3 +105,9 @@ Subodh
 ## 📌 Project Category
 
 Machine Learning | Data Analytics | Educational Technology
+## 🌐 Live Demo
+
+Experience EduInsight AI directly in your browser.
+
+[🚀 Launch EduInsight AI](https://eduinsight-ai-subodh.streamlit.app)
+
