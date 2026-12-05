@@ -149,42 +149,6 @@ elif study_coefficient > 0:
 else:
     st.warning("Unable to estimate required study hours.")
 
-st.header("Target Marks Calculator")
-
-marks_gap = max(0, target_marks - predicted_marks)
-
-study_index = list(model.feature_names_in_).index("Study_Hours")
-
-study_coefficient = float(model.coef_[study_index])
-
-required_hours = float(study_hours)
-
-if marks_gap == 0:
-    st.success("Your predicted marks meet your target!")
-
-elif study_coefficient > 0:
-    required_hours = study_hours + (
-        (target_marks - prediction) / study_coefficient
-    )
-
-    if required_hours <= 9:
-        st.metric(
-            "Required Daily Study Hours",
-            f"{required_hours:.2f} hrs"
-        )
-
-        st.metric(
-            "Additional Study Hours",
-            f"{required_hours - study_hours:.2f} hrs"
-        )
-
-    else:
-        st.warning(
-            "Improve other academic factors along with study hours."
-        )
-
-else:
-    st.warning("Unable to estimate required study hours.")
 
 st.header("Personalized 7-Day Study Timetable")
 
