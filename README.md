@@ -1,3 +1,4 @@
+
 # 🎓 EduInsight AI
 
 ## Intelligent Student Performance Analysis System
@@ -111,3 +112,6 @@ Experience EduInsight AI directly in your browser.
 
 [🚀 Launch EduInsight AI](https://eduinsight-ai-subodh.streamlit.app)
 
+## 📸 Application Screenshot
+
+![EduInsight AI Dashboard](dashboard.png)
